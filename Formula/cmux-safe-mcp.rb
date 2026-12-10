@@ -1,8 +1,8 @@
 class CmuxSafeMcp < Formula
   desc "MCP server with only the safe parts of cmux: agents can list, open, arrange and label workspaces and notify you, but never type into terminals, run commands or read screens"
   homepage "https://github.com/bpeterme/cmux-safe-mcp"
-  url "https://github.com/bpeterme/cmux-safe-mcp/archive/refs/tags/2026.12.04.2.tar.gz"
-  sha256 "414b59a8c60e8e57f802206fe5bfe69af03a91adec738ba8a2b2a44f0a178443"
+  url "https://github.com/bpeterme/cmux-safe-mcp/archive/refs/tags/2026.12.07.0.tar.gz"
+  sha256 "041a37ecdbb4bcda78e39db768e2465dfd13402c5fff1c87fef89fa18fbfa54d"
   license "MIT"
 
   head "https://github.com/bpeterme/cmux-safe-mcp.git", branch: "dev"
